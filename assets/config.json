@@ -1,0 +1,33 @@
+{
+  "size": [
+    960,
+    720
+  ],
+  "frames": 1399,
+  "fps": 30,
+  "words": [],
+  "name": "实景里的涂鸦伙伴",
+  "slug": "nle-doodle-friends",
+  "qa": [
+    42,
+    159,
+    374,
+    574,
+    705,
+    1110
+  ],
+  "slots": 6,
+  "keys": [
+    "inputs",
+    "audio",
+    "cycle"
+  ],
+  "decode": [
+    0,
+    0,
+    80,
+    0,
+    0,
+    0
+  ]
+}
